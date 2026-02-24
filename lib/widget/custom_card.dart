@@ -20,7 +20,7 @@ class CustomCard extends StatelessWidget {
         children: [
           Image.network('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkv5sWEvwOhD_gAxRaQwSLSUFzfWRWtlNQed6Edt3rGA&s'),
 
-           Text("Iphone"),
+           Text("Iphone",style: TextStyle(fontSize: 20),),
            Text("20000"),
     
         ],
